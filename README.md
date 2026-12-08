@@ -1,8 +1,8 @@
 # ĐỘT NHẬP (2D Top-down Stealth-Puzzle Game)
 
-Đồ án môn học **Lập trình Game cơ bản** & **Lập trình Âm thanh** — Học viện Công nghệ Bưu chính Viễn thông (PTIT).
+Đồ án môn học **Lập trình Game cơ bản** & **Lập trình Âm thanh** - Học viện Công nghệ Bưu chính Viễn thông (PTIT).
 
-* **Sinh viên thực hiện:** Nguyễn Bá Hùng — B24DCGA058
+* **Sinh viên thực hiện:** Nguyễn Bá Hùng - B24DCGA058
 * **Lớp hành chính:** D24CQGA02-B
 * **Đơn vị:** Viện Công nghệ Thông tin và Truyền thông (CDIT)
 * **Nền tảng phát triển:** Unity Engine (C#, URP 2D, TextMeshPro)
@@ -34,7 +34,3 @@ Phiên bản hiện tại hoàn thiện trọn vẹn **15 màn chơi đầu tiê
 | **`E`** (Nhấn giữ) | Hack trạm máy chủ để ngắt lưới Laser / mở khóa cửa |
 | **`F`** | Hạ gục lén lút từ phía sau lưng lính thường |
 | **`Esc`** | Tạm dừng trò chơi & điều chỉnh âm lượng BGM / SFX |
-
-1. Truy cập mục **Releases** ở cột bên phải của repository này và tải file nén bản build Windows (`.zip`).
-2. Giải nén toàn bộ thư mục ra máy tính (giữ nguyên file `.exe` cùng thư mục `_Data` và các file `.dll` đi kèm).
-3. Mở file `.exe` để trải nghiệm trực tiếp từ **Level 01 đến Level 15**.
